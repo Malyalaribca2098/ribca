@@ -1,0 +1,111 @@
+body{ background-color: #e7fafc ;
+     padding: 20px;}
+h1{ color: #222; text-align: 
+    center ;font-size: 40spx;
+ }
+ h1:hover{ transform: scale(1.5);}
+p{ text-align: center;
+     font-size: 30px;}
+nav{ text-align: center;}
+nav a{
+      margin: 0 18px;
+       border: 1px solid black; 
+       padding: 8px;
+    color: #222;
+border-radius: 10px;
+}
+hr{
+    margin: 30px auto;
+    width: 800px; 
+    border-top: 2px solid;
+}     
+section{ background:white ; width: 800px;
+margin: 30px auto; padding: 20px; border-radius: 10px; box-shadow:0 4px 12px lightskyblue;
+}
+figure { 
+    text-align: center; 
+}
+figure img{ border-radius: 50%;
+    border: 3px solid#010909; 
+    box-shadow:0 4px 12px black;
+}
+figcaption{ 
+    font-size: 30px;
+}
+section h2{ 
+    border-bottom: 2px solid skyblue;
+    padding-bottom: 8px;
+} 
+form{
+text-align: center;
+font-size: 18px;
+}
+input,textarea{
+    width: 100%;
+    padding: 5px;
+}
+button{
+    margin-left: 25px;
+    padding: 10px; 
+    background-color: lightskyblue;
+    color: #e7fafc;
+    font-weight: bold; 
+    border-radius: 10px;
+}
+button:hover{
+    background-color: darkviolet;
+}
+article{
+    background-color: cornsilk; 
+padding: 20px;
+box-shadow: 0 3px 12px lightseagreen;
+border-left: 4px solid  violet;
+border-radius: 20%;
+margin-top: 60px;
+transition: trasform 0.8s;
+}
+article:hover{
+    transform: translateX(5px);
+}
+a{
+    text-decoration: none;
+}
+nav a: :hover{
+    text-decoration: underline;
+}
+li{
+    background-color: lightcyan;
+    border-radius: 5px;
+    padding: 10px;
+    margin: 20px 0 ;
+    text-align: left;
+    font-size: 20px;
+}
+ul{
+    list-style-type: none;
+}
+ol{
+    list-style-type: none;
+}
+li:hover{
+    background-color: lightslategray;
+    color: aliceblue;
+
+}
+span{
+    text-decoration: underline;
+    font-size: 20px;
+    font-weight: bold;
+}
+form{
+    text-align: center;
+    font-size: 15px;
+}
+input, textarea{
+    width: 100%; 
+    padding: 5px;
+}
+button{
+    margin-left: 15px;
+    padding: 10px;
+}
